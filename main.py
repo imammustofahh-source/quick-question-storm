@@ -1,4 +1,4 @@
-"""Secret diary, Day 214: quick question, full rebuild."""
+"""Secret diary entry, Day 214: quick question, full rebuild."""
 
 import os
 from pathlib import Path
